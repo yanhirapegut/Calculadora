@@ -49,7 +49,10 @@ button:hover {
   background-color: #41313f; /* Green */
   color: rgb(255, 255, 255);
 }
-cursor: pointer;
+
+button {
+    cursor: pointer;
+}
 
 #pantalla::placeholder {
 text-align: left;
