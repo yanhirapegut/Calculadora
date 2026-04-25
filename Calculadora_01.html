@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <input type="text" id="pantalla" placeholder="Resultado aquí..." >
+        <div class="Botones">
+            <button onclick="insertar('7')">7</button>
+            <button onclick="insertar('8')">8</button>
+            <button onclick="insertar('9')">9</button>
+            <button onclick="insertar('/')">/</button>
+            <br>
+            <button onclick="insertar('4')">4</button>
+            <button onclick="insertar('5')">5</button>
+            <button onclick="insertar('6')">6</button>
+            <button onclick="insertar('*')">*</button>
+            <br>
+            <button onclick="insertar('1')">1</button>
+            <button onclick="insertar('2')">2</button>           
+            <button onclick="insertar('1')">1</button>
+            <button onclick="agregar('-')">-</button>
+            <br>
+            <button onclick="agregar('0')">0</button>
+            <button onclick="limpiar()">C</button>
+            <button onclick="calcular()">=</button>
+            <button onclick="agregar('+')">+</button>
+        </div>    
+    </div>
+    <script src="script.js"></script>
+    
+    
+</body>
+</html>
